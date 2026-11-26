@@ -1,0 +1,8 @@
+{
+  "uuid": "kandilli-quake@cyeniyigit",
+  "name": "Kandilli Quake Info",
+  "description": "Shows today's earthquakes in Turkey from Kandilli Observatory (KOERI): daily summary, most active locations and the list of quakes ML 4.0 and above.\n\nKandilli Rasathanesi verisiyle bugünkü depremleri gösterir: günlük özet, en çok deprem olan konumlar ve ML 4.0 üzeri depremler.",
+  "shell-version": ["45", "46", "47", "48"],
+  "url": "https://github.com/cyeniyigit/kandilli-quake",
+  "version-name": "1.0"
+}
